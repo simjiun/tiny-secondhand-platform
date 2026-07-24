@@ -89,15 +89,6 @@ python3 -m unittest discover -s tests -v
 - 송금 잔액 변경 및 잔액 부족 거부
 - 신고 임계값 도달 시 상품 자동 차단
 
-## GitHub 게시
-
-이 프로젝트는 독립 Git 저장소로 초기화되어 있습니다. GitHub에서 `simjiun/tiny-secondhand-platform` public repository를 만든 뒤 아래 명령으로 올리면 됩니다.
-
-```bash
-git remote add origin https://github.com/simjiun/tiny-secondhand-platform.git
-git push -u origin main
-```
-
 ## 주요 환경 변수
 
 | 변수 | 기본값 | 설명 |
@@ -112,13 +103,3 @@ git push -u origin main
 | `APP_REPORT_THRESHOLD` | `3` | 자동 차단/정지 신고 임계값 |
 | `APP_MAX_REQUEST_BYTES` | `6291456` | 요청 본문 최대 크기 |
 | `APP_MAX_IMAGE_BYTES` | `2097152` | 이미지 파일 최대 크기 |
-
-## 보고서 PDF 생성
-
-`REPORT.md`를 수정한 뒤 아래 명령으로 제출용 PDF를 다시 생성합니다.
-
-```bash
-python3 scripts/make_report_pdf.py
-```
-
-결과물은 `dist/TinySecondhand_Report.pdf`에 저장됩니다.
